@@ -1,0 +1,407 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* evita que o topo da seção fique escondido atrás de um header fixo */
+}
+
+
+/* texto grande 500 texto pequeno 700 */ 
+
+
+body{
+  height: 100%;
+  background: url(background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+
+
+}
+
+header {
+  background: rgba(255, 255, 255, 0.278); /* ou sua cor desejada */
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* espaço entre logo/título e nav */
+  max-width: 95rem; /* opcional, para limitar largura */
+  margin: 40px auto 0 auto; /* centraliza no topo */
+}
+
+header img {
+  margin: 1rem;
+}
+
+nav {
+  display: flex;
+  align-items: center; 
+  margin-right: 1rem;
+}
+
+nav a {
+  color: white;
+  padding: 0.5rem;
+  text-decoration: none;
+  font-size: 22px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#inicio {
+
+  background: rgba(255, 255, 255, 0.278); /* ou sua cor desejada */
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  align-items: center;
+  max-width: 95rem; /* opcional, para limitar largura */
+  margin: 40px auto 0 auto; /* centraliza no topo */
+}
+
+#inicio h1 {
+color: white;
+ padding: 30px;
+ padding-bottom: 1px;
+ padding-top: 15px;
+ margin-top: 2px;
+ margin-bottom: 3px;
+ font-family: 'Segoe UI',sans-serif;
+ font-style: none;
+ font-size: 60px;
+ text-align: left;
+ text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.500);
+}
+
+
+
+#inicio p {
+ color: white;
+ padding: 30px;
+ padding-top: 5px;
+ margin-top: 2px;
+ font-family: 'Segoe UI',sans-serif;
+ font-style: none;
+ font-size: 25px;
+ text-align: left;
+ text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.700)
+}
+
+
+#sobre{
+  background: rgba(255, 255, 255, 0.278); /* ou sua cor desejada */
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  align-items: center;
+  max-width: 95rem; /* opcional, para limitar largura */
+  margin: 40px auto 0 auto; /* centraliza no topo */
+
+}
+
+
+#sobre h2 {
+ color: white;
+ padding: 30px;
+ padding-bottom: 1px;
+ padding-top: 15px;
+ margin-top: 2px;
+ margin-bottom: 3px;
+ font-family: 'Segoe UI',sans-serif;
+ font-style: none;
+ font-size: 40px;
+ text-align: left;
+ text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.500)
+}
+
+#sobre p {
+ color: white;
+ padding: 30px;
+ padding-top: 5px;
+ margin-top: 2px;
+ font-family: 'Segoe UI',sans-serif;
+ font-style: none;
+ font-size: 20px;
+ text-align: left;
+ line-height: 1.5;
+ text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.700)
+}
+
+#servicos{
+  background: rgba(255, 255, 255, 0.278); /* ou sua cor desejada */
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  align-items: center;
+  max-width: 95rem; /* opcional, para limitar largura */
+  margin: 40px auto 0 auto; /* centraliza no topo */
+}
+
+#servicos h2 {
+ color: white;
+ padding: 30px;
+ padding-bottom: 1px;
+ padding-top: 15px;
+ margin-top: 2px;
+ margin-bottom: 3px;
+ font-family: 'Segoe UI',sans-serif;
+ font-style: none;
+ font-size: 40px;
+ text-align: left;
+ text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.500)
+}
+
+#servicos p {
+ color: white;
+ padding: 5px 30px;
+ margin-top: 2px;
+ font-family: 'Segoe UI',sans-serif;
+ font-style: none;
+ font-size: 20px;
+ text-align: left;
+ text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.700)
+}
+
+
+.cards {
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+margin: 40px 20px;
+background-color: rgba(168, 231, 152, 0.603);
+width: 300px;
+height: 480px;
+border-radius: 10px;
+box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+text-align: center;
+transition: transform 180ms ease, box-shadow 180ms ease;
+will-change: transform, box-shadow;
+}
+
+.card>img {
+  width: 100%;
+  height: 200px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  transition: transform 180ms ease;
+}
+
+.card>img:hover {
+  transform: scale(1.03);
+}
+
+.card>h3 {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 25px;
+  padding: 10px;
+  color: rgb(255, 255, 255);
+}
+
+#servicos .card>p {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 18px;
+  padding: 0 10px;
+  color: rgb(255, 255, 255);
+  text-shadow: none;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: rgba(0, 0, 0, 0.18) 0px 12px 24px;
+}
+
+
+#Parceiros{
+  background: rgba(255, 255, 255, 0.278); /* ou sua cor desejada */
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  align-items: center;
+  max-width: 95rem; /* opcional, para limitar largura */
+  margin: 40px auto 0 auto; /* centraliza no topo */
+  padding-bottom: 20px;
+}
+
+#Parceiros h2 {
+ color: white;
+ padding: 30px;
+ padding-bottom: 1px;
+ padding-top: 15px;
+ margin-top: 2px;
+ margin-bottom: 3px;
+ font-family: 'Segoe UI',sans-serif;
+ font-style: none;
+ font-size: 40px;
+ text-align: left;
+ text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.500)
+
+ }
+
+#Parceiros p {
+ color: white;
+ padding: 5px 30px;
+ margin-top: 2px;
+ font-family: 'Segoe UI',sans-serif;
+ font-style: none;
+ font-size: 20px;
+ text-align: left;
+ text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.700);
+}
+
+.carousel {
+  margin: 25px auto;
+  width: 90%;
+  border: none;
+  display: flex;
+  overflow-x: auto;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;  
+}
+
+.group {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 1em;
+animation: spin 15s infinite linear;
+padding-right: 1em;
+}
+
+.logo {
+  flex: 0 0 5em;
+  height: 250px;
+  padding: 1em;
+  background: none;
+  font-size: 3rem;
+  border-radius: 5px;
+  align-items: center;
+}
+.logo img {
+  width: 100%;
+  height: auto;
+}
+
+@keyframes spin {
+  from {
+    translate: 0;
+  }
+  to {
+    translate: -100%;
+  }
+}
+
+#contato h2 {
+ color: white;
+ padding: 30px;
+ padding-bottom: 1px;
+ padding-top: 15px;
+ margin-top: 2px;
+ margin-bottom: 3px;
+ font-family: 'Segoe UI',sans-serif;
+ font-style: none;
+ font-size: 40px;
+ text-align: left;
+ text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.500)
+}
+
+#contato p {
+ color: white;
+ padding: 5px 30px;
+ margin-top: 2px;
+ font-family: 'Segoe UI',sans-serif;
+ font-style: none;
+ font-size: 20px;
+ text-align: left;
+ text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.700)
+}
+
+#contato{
+  background: rgba(255, 255, 255, 0.278); /* ou sua cor desejada */
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  align-items: center;
+  max-width: 95rem; /* opcional, para limitar largura */
+  margin: 40px auto 40px auto; /* centraliza no topo */
+  padding-bottom: 20px;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+  max-width: 700px;
+  margin: 20px 30px 40px;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: rgba(207, 247, 210, 0.027) 0 8px 20px;
+}
+
+form label {
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  margin-bottom: 4px;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.700);
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.014);
+  border: 1px solid rgba(255, 255, 255, 0.623);
+  color: #fff;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.700);
+  border-radius: 8px;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  outline: none;
+  transition: box-shadow 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+  line-height: 1.4;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+/* foco */
+input:focus,
+textarea:focus {
+  border-color: rgba(168,231,152,0.95);
+  box-shadow: 0 4px 18px rgba(168,231,152,0.12);
+}
+
+/* botão enviar */
+form button[type="submit"] {
+  width: max-content;
+  padding: 12px 18px;
+  background: rgba(227, 255, 196, 0.329);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: rgba(0,0,0,0.18) 0 8px 18px;
+  transition: transform 140ms ease, box-shadow 140ms ease, filter 140ms;
+  align-self: start;
+}
+
+form button[type="submit"]:hover {
+  transform: translateY(-4px);
+  filter: brightness(0.98);
+  box-shadow: rgba(0,0,0,0.28) 0 12px 28px;
+}
